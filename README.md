@@ -221,6 +221,7 @@
 - [iFunbox](https://www.i-funbox.com/en/index.html) - A general file management software for iPhone and other Apple products.
 - [3uTools](http://www.3u.com/) - An All-in-One management software for iOS devices.
 - [iTools](https://www.thinkskysoft.com/itools/) - An All-in-One solution for iOS devices management.
+- [IPA Inspector](https://github.com/IPAFuse/ipa-inspector) - A browser-based IPA inspector that reads an app's Info.plist (name, bundle ID, version, minimum iOS) and reports whether the main binary is FairPlay-encrypted, without uploading the file. Static check only: it does not validate signatures or entitlements.
 
 ### TCC & Permissions Tools
 
