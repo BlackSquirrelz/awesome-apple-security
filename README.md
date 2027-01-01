@@ -123,6 +123,7 @@
 
 ## Log Analysis
 
+- [App Privacy Report analyzer and field guide](https://github.com/Bahoz420/app-privacy-report-ndjson) - Explains every field of the iOS App Privacy Report export (.ndjson) and sorts it by app, in the browser or with Node.js, offline.
 - [Unified Log](https://eclecticlight.co/2018/03/20/macos-unified-log-2-content-and-extraction/) - A primer on macOS Unified Log.
 - [Unified Log in Incident Response](https://www.crowdstrike.com/blog/how-to-leverage-apple-unified-log-for-incident-response/) - Using the Unified Log for Incident Response.
 
